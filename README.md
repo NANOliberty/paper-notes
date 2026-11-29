@@ -3,7 +3,7 @@
 논문을 빠르게 읽고 필요한 것만 메모하는 저장소입니다.
 
 - **논문 추가:** 아래 표에 한 줄을 추가합니다.
-- **진행:** ⬜ 대기 / 📖 읽는 중 / ✅ 완료
+- **진행:** ⬜ 대기 / △ 읽는 중 / ▲ 완료
 - **★:** 먼저 읽을 논문. 숫자는 서비스를 만드는 순서이고, ☆는 여유가 있을 때 읽습니다.
 - **길게 쓰고 싶은 논문:** [notes/_template.md](notes/_template.md)를 복사해 `notes/연도-제목.md`로 저장하고, 표의 논문 칸 뒤에 노트 링크를 붙입니다(기존 줄 참고).
 - PDF는 올리지 않습니다(`.gitignore`). 링크만 둡니다.
@@ -35,7 +35,7 @@
 | | ⬜ | 시스템 구조 | [Graph Convolutional Neural Networks for Web-Scale Recommender Systems](https://arxiv.org/abs/1806.01973) (Ying 외, PinSage) | 2018 | | 사용자 행동이 쌓인 뒤 그래프 기반으로 넘어가는 확장 경로. 인용만 |
 | | ⬜ | 평가 | [Algorithmic Effects on the Diversity of Consumption on Spotify](https://doi.org/10.1145/3366423.3380281) (Anderson 외) | 2020 | | 다양성을 서비스 지표로 두는 근거. 인용만 |
 | | ⬜ | 평가 | [Exploring the Filter Bubble: The Effect of Using Recommender Systems on Content Diversity](https://doi.org/10.1145/2566486.2568012) (Nguyen 외) | 2014 | | "추천을 따르면 편협해진다"는 가정을 그대로 쓰지 않고 측정. 인용만 |
-| | ⬜ | 추천 개수 | [Understanding the Role of Latent Feature Diversification on Choice Difficulty and Satisfaction](https://doi.org/10.1007/s11257-016-9178-6) (Willemsen 외) | 2016 | | 개수보다 목록 안 항목이 서로 얼마나 다른지가 중요. 재정렬 다양성 근거 |
+| | ▲ | 추천 개수 | [Understanding the Role of Latent Feature Diversification on Choice Difficulty and Satisfaction](https://doi.org/10.1007/s11257-016-9178-6) (Willemsen 외) | 2016 | | 'Choice Overload' is likelier when items are equally attractive and similar; diverse small sets are as satisfying as Top-N and easier to choose from (for the movie domain, 2 online studies). |
 | | ⬜ | 추천 개수 | [When Choice Is Demotivating](https://faculty.washington.edu/jdb/345/345%20Articles/Iyengar%20&%20Lepper%20%282000%29.pdf) (Iyengar·Lepper) | 2000 | | 후보를 줄이는 설계의 근거. 아래 메타분석과 함께 인용. 인용만 |
 | | ⬜ | 추천 개수 | [Can There Ever Be Too Many Options? A Meta-Analytic Review of Choice Overload](https://doi.org/10.1086/651235) (Scheibehenne 외) | 2010 | | 평균 효과가 사실상 0. "적을수록 좋다"는 일반 법칙이 아님. 인용만 |
 | | ⬜ | 추천 개수 | [Choice Overload: A Conceptual Review and Meta-Analysis](https://doi.org/10.1016/j.jcps.2014.08.002) (Chernev 외) | 2015 | | 과부하를 좌우하는 요인 4가지. 무드픽 사용 장면은 과부하가 커지는 조건. 인용만 |
